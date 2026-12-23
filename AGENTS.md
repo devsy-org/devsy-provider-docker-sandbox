@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> Development has moved to [devsy-org/providers](https://github.com/devsy-org/providers/tree/main/docker-sandbox). This repository only hosts releases. Open issues and pull requests there.
+
 ---
 
 ## Environment Setup
