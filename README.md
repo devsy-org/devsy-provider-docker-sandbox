@@ -31,11 +31,11 @@ Compatibility warnings are always emitted once per process, even when the log le
 
 Diagnostics redact values of environment variables whose names identify secrets, tokens, passwords, credentials, or API keys, and the `COMMAND` value. This does not identify every possible secret. Host side redaction remains necessary.
 
-Contributors: [AGENTS.md](AGENTS.md).
+Contributors: [AGENTS.md](https://github.com/devsy-org/providers/blob/main/docker-sandbox/AGENTS.md).
 
 ## Releases
 
-Release Please opens a release PR for user-facing changes. Before it can merge, the maintainer qualifies its base commit on a Mac and stores reviewed evidence in the `SBX_NATIVE_EVIDENCE` repository variable. Re-run the failed `Release evidence` job or all failed jobs to continue. Re-running only `CI Success` retains the failed evidence result. If the base changes, qualify the new base. After the PR merges, the workflow creates a draft and tag, verifies the evidence again, and publishes the assets. See [AGENTS.md](AGENTS.md) for the qualification inputs and recovery instructions.
+Release Please opens a release PR for user-facing changes. Before it can merge, the maintainer qualifies its base commit on a Mac and stores reviewed evidence in the `SBX_NATIVE_EVIDENCE` repository variable. Re-run the failed `Release evidence` job or all failed jobs to continue. Re-running only `CI Success` retains the failed evidence result. If the base changes, qualify the new base. After the PR merges, the workflow creates a draft and tag, verifies the evidence again, and publishes the assets. See [AGENTS.md](https://github.com/devsy-org/providers/blob/main/docker-sandbox/AGENTS.md) for the qualification inputs and recovery instructions.
 
 ## License
 
